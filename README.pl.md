@@ -6,12 +6,12 @@
 
 [🇬🇧 English](README.md) · 🇵🇱 Polski
 
-[![Downloads](https://img.shields.io/github/downloads/TWOJ-LOGIN/pixelcheck/total?style=for-the-badge&label=Pobrania&color=2563eb&logo=github)](https://github.com/TWOJ-LOGIN/pixelcheck/releases)
-[![Stars](https://img.shields.io/github/stars/TWOJ-LOGIN/pixelcheck?style=for-the-badge&label=Gwiazdki&color=f59e0b&logo=github)](https://github.com/TWOJ-LOGIN/pixelcheck/stargazers)
-[![Release](https://img.shields.io/github/v/release/TWOJ-LOGIN/pixelcheck?style=for-the-badge&label=Wersja&color=10b981)](https://github.com/TWOJ-LOGIN/pixelcheck/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/ExTwizzy/pixelcheck/total?style=for-the-badge&label=Pobrania&color=2563eb&logo=github)](https://github.com/ExTwizzy/pixelcheck/releases)
+[![Stars](https://img.shields.io/github/stars/ExTwizzy/pixelcheck?style=for-the-badge&label=Gwiazdki&color=f59e0b&logo=github)](https://github.com/ExTwizzy/pixelcheck/stargazers)
+[![Release](https://img.shields.io/github/v/release/ExTwizzy/pixelcheck?style=for-the-badge&label=Wersja&color=10b981)](https://github.com/ExTwizzy/pixelcheck/releases/latest)
 [![License](https://img.shields.io/badge/Licencja-MIT-6b7280?style=for-the-badge)](LICENSE)
 
-<a href="https://github.com/TWOJ-LOGIN/pixelcheck/releases/latest/download/PixelCheck.exe">
+<a href="https://github.com/ExTwizzy/pixelcheck/releases/latest/download/PixelCheck.exe">
   <img src="https://img.shields.io/badge/⬇_POBIERZ_TERAZ-Windows_x64-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="Pobierz teraz" height="48">
 </a>
 
@@ -56,7 +56,7 @@ Po teście oceń każdy moduł, wpisz liczbę martwych i zablokowanych pikseli, 
 Wymagany Node.js 18+.
 
 ```bash
-git clone https://github.com/TWOJ-LOGIN/pixelcheck.git
+git clone https://github.com/ExTwizzy/pixelcheck.git
 cd pixelcheck
 npm install
 npm run dev         # tryb deweloperski w przeglądarce
